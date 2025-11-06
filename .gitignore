@@ -1,5 +1,35 @@
 ﻿__pycache__/
 *.py[cod]
+*$py.class
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# Secrets and environment
+.env
+.env.*
+secrets.json
+
+# OS files
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
 env/
 venv/
 .venv/
